@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    image: defect-api:latest
+    ports:
+      - "8000:8000"
+    environment:
+      CONF_THRESHOLD: "0.40"
+      DEVICE: "cpu"
+    restart: unless-stopped

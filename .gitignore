@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+runs/
+results/val_test/
+*.onnx
+.pytest_cache/
+.ruff_cache/
+yolo11n.pt

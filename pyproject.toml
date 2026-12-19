@@ -1,0 +1,18 @@
+[project]
+name = "industrial-defect-detection-api"
+version = "1.0.0"
+description = "PCB surface-defect detection with YOLO11, served by FastAPI and Docker"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]
+ignore = ["E702", "E741", "B008"]  # B008: FastAPI File()/Query() defaults are idiomatic
